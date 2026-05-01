@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data & Models
+data/
+*.pth
+*.h5
+*.weights
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store

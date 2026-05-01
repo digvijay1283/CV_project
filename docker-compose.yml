@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  anpr-api:
+    build: .
+    container_name: anpr_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src:/app/src
+      - ./app:/app/app
+    environment:
+      - PYTHONUNBUFFERED=1
